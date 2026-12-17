@@ -1,0 +1,3 @@
+python-telegram-bot==21.6
+yt-dlp[default]
+pymongo[srv]==4.8.0
